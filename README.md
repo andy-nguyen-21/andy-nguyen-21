@@ -19,10 +19,24 @@ A passionate and driven **Data Analyst** with a focus on uncovering insights and
 
 ### **📈 Current Project**
 
-I'm currently working on a personal project to analyze the Brazilian E-commerce Public Dataset from Olist. The goal is to explore key business questions, such as:
-* What are the primary drivers of sales and revenue?
-* How does logistics performance (e.g., shipping time, freight cost) impact customer satisfaction and sales?
-* What are the key customer and product trends?
+Daily **SJC gold prices (TPHCM)** from **2016-01-01 to today**.  
+Data updates automatically via GitHub Actions.
+
+## 📊 Dataset
+- File: [`sjc_gold_prices.csv`](sjc_gold_prices.csv)  
+- Columns: `date`, `time`, `gia_mua` (buy), `gia_ban` (sell)  
+
+👉 [Raw CSV](https://raw.githubusercontent.com/andy-nguyen-21/gold-market-data-vietnam/main/sjc_gold_prices.csv)
+
+## ⚡ Automation
+- Script: `update_gold.py`  
+- Workflow: `.github/workflows/update.yml`  
+Runs daily to append new data.
+
+## 📈 Dashboards
+- **Power BI (in progress):** Vietnam gold market trends  
+- **Next project:** Brazil E-commerce analytics  
+
 
 You can find the full analysis and code in my pinned repositories below.
 
